@@ -1,6 +1,3 @@
-<hr>
-<p><em>Last updated: November 2025</em></p></body></html># LaTeX Docker Ubuntu - Complete Documentation
-
 ## Overview
 
 **latex-docker-ubuntu** provides Docker images for LaTeX compilation built on Ubuntu 22.04 LTS. These images are designed for CI/CD workflows, local development, and reproducible builds.
